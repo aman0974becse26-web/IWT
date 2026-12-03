@@ -1,0 +1,112 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Flexbox with Transformation</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: lightgray;
+        }
+
+        h1 {
+            text-align: center;
+            color: black;
+        }
+
+        .container {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 25px;
+            padding: 30px;
+        }
+
+        .box {
+            width: 150px;
+            height: 150px;
+            color: white;
+            font-size: 22px;
+            font-weight: bold;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            border-radius: 10px;
+            transition: transform 0.5s;
+        }
+
+        .box1 {
+            background-color: red;
+        }
+
+        .box2 {
+            background-color: blue;
+        }
+
+        .box3 {
+            background-color: green;
+        }
+
+        .box4 {
+            background-color: orange;
+        }
+
+        .box5 {
+            background-color: purple;
+        }
+
+        .box6 {
+            background-color: brown;
+        }
+
+        /* Transformation Properties */
+
+        .box1:hover {
+            transform: translate(20px, 20px);
+        }
+
+        .box2:hover {
+            transform: rotate(45deg);
+        }
+
+        .box3:hover {
+            transform: scale(1.3);
+        }
+
+        .box4:hover {
+            transform: skew(20deg);
+        }
+
+        .box5:hover {
+            transform: translateX(30px) rotate(20deg);
+        }
+
+        .box6:hover {
+            transform: scale(1.2) rotate(15deg);
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h1>FLEXBOX WITH TRANSFORMATION</h1>
+
+    <div class="container">
+
+        <div class="box box1">Box 1</div>
+        <div class="box box2">Box 2</div>
+        <div class="box box3">Box 3</div>
+        <div class="box box4">Box 4</div>
+        <div class="box box5">Box 5</div>
+        <div class="box box6">Box 6</div>
+
+    </div>
+
+</body>
+</html>
+     

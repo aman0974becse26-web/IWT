@@ -1,0 +1,239 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Online Shopping Store</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f1f5f9;
+        }
+
+        header {
+            background-color: #172554;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        nav {
+            background-color: #1e40af;
+            text-align: center;
+            padding: 15px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            font-weight: bold;
+        }
+
+        .intro {
+            text-align: center;
+            padding: 25px;
+        }
+
+        .intro h2 {
+            color: #1e3a8a;
+        }
+
+        .products {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+            padding: 25px;
+        }
+
+        .card {
+            width: 260px;
+            min-height: 390px;
+            padding: 20px;
+            margin: 10px;
+            background-color: white;
+            border: 2px solid #cbd5e1;
+            border-radius: 12px;
+            text-align: center;
+            box-shadow: 0 4px 10px #cccccc;
+        }
+
+        .card img {
+            width: 180px;
+            height: 150px;
+            object-fit: contain;
+        }
+
+        .card h3 {
+            color: #1e3a8a;
+            font-size: 21px;
+        }
+
+        .description {
+            color: #64748b;
+            line-height: 1.5;
+        }
+
+        .price {
+            color: #15803d;
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        .old-price {
+            color: gray;
+            text-decoration: line-through;
+            font-size: 15px;
+        }
+
+        button {
+            background-color: #2563eb;
+            color: white;
+            padding: 12px 20px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #1e3a8a;
+        }
+
+        .offer {
+            background-color: #fef3c7;
+            color: #92400e;
+            padding: 8px;
+            border-radius: 5px;
+        }
+
+        footer {
+            background-color: #172554;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>SMART SHOPPING STORE</h1>
+    <p>Your One-Stop Online Shopping Destination</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#products">Products</a>
+    <a href="#offers">Offers</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<div class="intro" id="home">
+    <h2>Welcome to Our Store</h2>
+
+    <p>
+        Discover quality products at affordable prices.
+        Choose your favourite products from our collection.
+    </p>
+</div>
+
+<h2 style="text-align:center;" id="products">
+    Our Popular Products
+</h2>
+
+<div class="products">
+
+    <!-- Product 1 -->
+    <div class="card">
+        <img src="https://placehold.co/180x150?text=Smart+Watch"
+             alt="Smart Watch">
+
+        <h3>Smart Watch</h3>
+
+        <p class="description">
+            Stylish smart watch with fitness tracking,
+            notifications and modern features.
+        </p>
+
+        <p class="old-price">₹2,999</p>
+        <p class="price">₹1,999</p>
+
+        <p class="offer">33% OFF</p>
+
+        <button onclick="alert('Smart Watch selected!')">
+            Buy Now
+        </button>
+    </div>
+
+    <!-- Product 2 -->
+    <div class="card">
+        <img src="https://placehold.co/180x150?text=Headphones"
+             alt="Headphones">
+
+        <h3>Wireless Headphones</h3>
+
+        <p class="description">
+            Enjoy clear sound, comfortable design
+            and wireless connectivity.
+        </p>
+
+        <p class="old-price">₹1,999</p>
+        <p class="price">₹1,299</p>
+
+        <p class="offer">35% OFF</p>
+
+        <button onclick="alert('Headphones selected!')">
+            Buy Now
+        </button>
+    </div>
+
+    <!-- Product 3 -->
+    <div class="card">
+        <img src="https://placehold.co/180x150?text=Backpack"
+             alt="Backpack">
+
+        <h3>College Backpack</h3>
+
+        <p class="description">
+            Spacious and durable backpack
+            suitable for college and travelling.
+        </p>
+
+        <p class="old-price">₹1,499</p>
+        <p class="price">₹999</p>
+
+        <p class="offer">33% OFF</p>
+
+        <button onclick="alert('Backpack selected!')">
+            Buy Now
+        </button>
+    </div>
+
+</div>
+
+<div class="intro" id="offers">
+    <h2>Special Offers</h2>
+    <p>Enjoy affordable prices and exciting discounts
+       on selected products.</p>
+</div>
+
+<div class="intro" id="contact">
+    <h2>Contact Us</h2>
+    <p>Email: support@example.com</p>
+    <p>Customer Support: Monday to Saturday</p>
+</div>
+
+<footer>
+    <p>© 2026 Smart Shopping Store</p>
+    <p>Designed using HTML and CSS</p>
+</footer>
+
+</body>
+</html>

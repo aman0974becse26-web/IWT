@@ -1,0 +1,64 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Flexbox - 6 Boxes</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color: lightgray;
+        }
+
+        h1 {
+            text-align: center;
+        }
+
+        .container {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .box {
+            width: 150px;
+            height: 150px;
+            color: white;
+            font-size: 25px;
+            font-weight: bold;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border-radius: 10px;
+        }
+
+        .box1 { background-color: red; }
+        .box2 { background-color: blue; }
+        .box3 { background-color: green; }
+        .box4 { background-color: orange; }
+        .box5 { background-color: purple; }
+        .box6 { background-color: brown; }
+
+    </style>
+</head>
+
+<body>
+
+    <h1>CSS FLEXBOX</h1>
+
+    <div class="container">
+
+        <div class="box box1">Box 1</div>
+        <div class="box box2">Box 2</div>
+        <div class="box box3">Box 3</div>
+        <div class="box box4">Box 4</div>
+        <div class="box box5">Box 5</div>
+        <div class="box box6">Box 6</div>
+
+    </div>
+
+</body>
+</html>

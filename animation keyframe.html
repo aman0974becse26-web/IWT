@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+
+.box {
+    width: 150px;
+    height: 150px;
+    background: coral;
+    margin: 100px auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-size: 20px;
+    animation: animate 4s infinite;
+}
+
+@keyframes animate {
+    0% {
+        transform: rotate(0deg) scale(1);
+        background: coral;
+    }
+
+    25% {
+        transform: rotate(90deg) scale(1.2);
+        background: blue;
+    }
+
+    50% {
+        transform: rotate(180deg) scale(1.5);
+        background: green;
+    }
+
+    75% {
+        transform: rotate(270deg) scale(1.2);
+        background: purple;
+    }
+
+    100% {
+        transform: rotate(360deg) scale(1);
+        background: coral;
+    }
+}
+
+</style>
+</head>
+<body>
+
+<div class="box">Animation</div>
+
+</body>
+</html>

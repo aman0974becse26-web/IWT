@@ -1,0 +1,97 @@
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Keyframes</title>
+
+    <style>
+        body {
+            background-color: lightgray;
+            font-family: Arial;
+            text-align: center;
+        }
+
+        h1 {
+            color: black;
+        }
+
+        .container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 400px;
+            perspective: 600px;
+        }
+
+        .box {
+            width: 150px;
+            height: 150px;
+            background-color: red;
+            color: white;
+            font-size: 22px;
+            font-weight: bold;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border-radius: 15px;
+
+            animation: myanimation 5s infinite;
+        }
+
+        @keyframes myanimation {
+
+            0% {
+                transform: translate(0, 0) rotate(0deg)
+                           scale(1) skew(0deg);
+                background-color: red;
+            }
+
+            20% {
+                transform: translateX(100px) rotate(45deg)
+                           scale(1.2) skew(10deg);
+                background-color: blue;
+            }
+
+            40% {
+                transform: translateY(-80px) rotate(90deg)
+                           scale(1.3) skew(20deg);
+                background-color: green;
+            }
+
+            60% {
+                transform: translate(100px, 50px) rotateY(180deg)
+                           scale(1.1);
+                background-color: orange;
+            }
+
+            80% {
+                transform: translate(-80px, -50px) rotateX(180deg)
+                           scale(1.2) skew(-15deg);
+                background-color : purple;
+            }
+
+            100% {
+                transform : translate(0, 0) rotate(360deg)
+                           scale(1) skew(0deg);
+                background-color: red;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h1>ALL IN ONE KEYFRAMES ANIMATION</h1>
+
+    <div class="container">
+
+        <div class="box">
+            ANIMATION
+        </div>
+
+    </div>
+
+</body>
+</html>

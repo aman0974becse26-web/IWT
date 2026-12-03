@@ -1,0 +1,85 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>3D Rotate Transform</title>
+
+    <style>
+        body {
+            background-color: lightgray;
+            font-family: Arial;
+            text-align: center;
+        }
+
+        h1 {
+            color: black;
+        }
+
+        .container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 60px;
+            flex-wrap: wrap;
+            padding: 50px;
+            perspective: 600px;
+        }
+
+        .box {
+            width: 150px;
+            height: 150px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            font-size: 22px;
+            font-weight: bold;
+            border-radius: 10px;
+            transition: transform 1s;
+        }
+
+        .box1 {
+            background-color: red;
+        }
+
+        .box2 {
+            background-color: blue;
+        }
+
+        .box3 {
+            background-color: green;
+        }
+
+        /* 3D Rotation */
+
+        .box1:hover {
+            transform: rotateX(180deg);
+        }
+
+        .box2:hover {
+            transform: rotateY(180deg);
+        }
+
+        .box3:hover {
+            transform: rotateZ(180deg);
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h1>3D ROTATE TRANSFORM</h1>
+
+    <div class="container">
+
+        <div class="box box1">Rotate X</div>
+
+        <div class="box box2">Rotate Y</div>
+
+        <div class="box box3">Rotate Z</div>
+
+    </div>
+
+</body>
+</html>

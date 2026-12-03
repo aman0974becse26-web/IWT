@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Student Portal</title>
+<style>
+body { font-family: Arial; margin: 0; background: #eef2f7; }
+header, footer { background: #183153; color: white; text-align: center; padding: 15px; }
+nav { background: #3157c8; padding: 12px; text-align: center; }
+nav a { color: white; margin: 12px; text-decoration: none; }
+section { background: white; margin: 20px; padding: 20px; border-radius: 8px; }
+button { background: #3157c8; color: white; padding: 10px; border: 0; cursor: pointer; }
+input, textarea { display: block; padding: 8px; margin: 8px 0; }
+</style>
+</head>
+<body>
+
+<header><h1>College Student Portal</h1></header>
+
+<nav aria-label="Main navigation">
+<a href="#home">Home</a>
+<a href="#courses">Courses</a>
+<a href="#feedback">Feedback</a>
+</nav>
+
+<main>
+<section id="home">
+<h2>Welcome, Student!</h2>
+<p>Attendance: 90% | Assignments: 3 Pending</p>
+<button onclick="alert('Profile opened!')">View Profile</button>
+</section>
+
+<section id="courses">
+<h2>My Courses</h2>
+<p>1. Programming in C</p>
+<p>2. Web Technology</p>
+<p>3. Mathematics</p>
+</section>
+
+<section id="feedback">
+<h2>Feedback Form</h2>
+<form onsubmit="event.preventDefault(); document.getElementById('msg').textContent='Feedback submitted successfully!';">
+<label for="name">Name:</label>
+<input id="name" type="text" required>
+
+<label for="email">Email:</label>
+<input id="email" type="email" required>
+
+<label for="comments">Feedback:</label>
+<textarea id="comments" required></textarea>
+
+<button type="submit">Submit</button>
+<p id="msg" role="status" aria-live="polite"></p>
+</form>
+</section>
+</main>
+
+<footer><p>© 2026 Student Portal</p></footer>
+</body>
+</html>

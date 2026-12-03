@@ -1,0 +1,145 @@
+
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>News Portal</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #f1f5f9;
+}
+
+header {
+    background: navy;
+    color: white;
+    text-align: center;
+    padding: 2vh;
+}
+
+nav {
+    background: blue;
+    padding: 1em;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 1em;
+}
+
+.container {
+    width: 90%;
+    margin: 2vh auto;
+    display: flex;
+    gap: 2%;
+}
+
+.news {
+    background: white;
+    padding: 2%;
+    flex: 3;
+}
+
+.sidebar {
+    background: lightblue;
+    padding: 2%;
+    flex: 1;
+}
+
+article {
+    background: #e0f2fe;
+    margin: 1em 0;
+    padding: 1em;
+    border-radius: 8px;
+}
+
+footer {
+    background: navy;
+    color: white;
+    text-align: center;
+    padding: 2vh;
+}
+
+/* Tablet */
+@media(max-width: 800px) {
+    .container {
+        flex-direction: column;
+    }
+}
+
+/* Mobile */
+@media(max-width: 500px) {
+    nav a {
+        display: block;
+        margin: 10px;
+    }
+
+    header h1 {
+        font-size: 7vw;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>DAILY NEWS</h1>
+    <p>Your Daily News & Updates</p>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#">Sports</a>
+    <a href="#">Technology</a>
+    <a href="#">Business</a>
+</nav>
+
+<div class="container">
+
+    <div class="news">
+        <h2>Latest News</h2>
+
+        <article>
+            <h3>Technology is Growing</h3>
+            <p>Technology is transforming education,
+            business and our daily lives.</p>
+        </article>
+
+        <article>
+            <h3>Sports Updates</h3>
+            <p>Players are preparing for upcoming
+            international competitions.</p>
+        </article>
+
+        <article>
+            <h3>Education News</h3>
+            <p>Digital learning is creating new
+            opportunities for students.</p>
+        </article>
+    </div>
+
+    <aside class="sidebar">
+        <h2>Trending</h2>
+        <p>• AI Technology</p>
+        <p>• Sports News</p>
+        <p>• Business Updates</p>
+    </aside>
+
+</div>
+
+<footer>
+    <p>© 2026 Daily News | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
