@@ -1,0 +1,31 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>CSS Animation</title>
+<style>
+.box {
+width:150px;
+height:150px;
+background:orange;
+margin:80px auto;
+text-align:center;
+padding:20px;
+transition:1s;
+animation:move 2s infinite alternate;
+}
+.box:hover {
+transform:rotate(15deg) scale(1.2);
+background:lightblue;
+}
+@keyframes move {
+from { transform:translateY(0); }
+to { transform:translateY(-30px); }
+}
+</style>
+</head>
+<body>
+<h2 align="center">CSS Effects</h2>
+<div class="box">Hover Me</div>
+</body>
+</html>
