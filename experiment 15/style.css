@@ -1,0 +1,39 @@
+
+
+body {
+    background-color: #f0f8ff;
+    margin: 20px;
+}
+
+
+h2 {
+    color: purple;
+    font-size: 25px;
+}
+
+
+.text {
+    color: darkgreen;
+    font-style: italic;
+    text-decoration: underline;
+}
+
+
+#heading {
+    border: 2px solid blue;
+}
+
+
+ul {
+    font-size: 20px;
+    color: brown;
+}
+
+
+footer {
+    background-color: navy;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    font-size: 16px;
+}
