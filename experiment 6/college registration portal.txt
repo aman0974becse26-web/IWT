@@ -1,0 +1,3 @@
+Experiment no. 6
+
+Aim: A college want to collect student information through an online registration portal. Create an HTML5 form using text field , password field, radio buttons, checkboxes , dropdown list, text area, and button.
